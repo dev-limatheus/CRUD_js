@@ -1,0 +1,70 @@
+*{
+    box-sizing: border-box;
+    font-family:sans-serif;
+}
+
+header{
+    margin: 0 auto;
+    text-align: center;
+    font-weight: bold;
+    background-color: #ccc;
+    max-width: 200px;
+    border-radius: 10px;
+}
+
+.tabela{
+    justify-content: space-between;
+    margin: 0 auto;
+    border: 2px solid #ccc;
+}
+
+form{
+    padding: 30px;
+    border-right: 2px solid #ccc;
+    text-align: end;
+    
+    label{
+        font-weight: bold;
+        font-size: 18px;
+    }
+    input{
+        padding: 10px;
+        font-weight: bold;
+        margin-bottom: 10px;
+        border-radius: 10px;
+        border: 2px solid #ccc;
+    }
+    
+}
+
+.adicionar{
+    cursor: pointer;
+}
+
+.adicionar:hover{
+    transform: scale(1.1);
+    background-color: #6a6969;
+}
+
+.lista{
+    margin: 0 auto;
+
+    th{
+        margin: 0 auto;
+        padding: 10px 36px;
+        background-color: #ccc;
+        border-radius: 10px;
+        text-align: center;
+    }
+    tbody td{
+        border: 2px solid #ccc;
+        border-radius: 10px;
+        padding: 8px;
+        text-align: center;
+
+        a{
+            cursor: pointer;
+        }
+    }
+
+}
